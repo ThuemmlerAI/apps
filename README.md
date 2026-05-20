@@ -1,2 +1,7 @@
-# apps
-Public legal pages and app support pages for Thümmler AI apps.
+# Thümmler AI Apps
+
+Public app support, privacy policy, terms, and imprint pages for Thümmler AI mobile apps.
+
+GitHub Pages URL:
+
+https://thuemmlerai.github.io/apps/
